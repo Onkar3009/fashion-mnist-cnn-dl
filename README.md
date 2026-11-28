@@ -20,3 +20,7 @@ python -m venv .venv
 ```
 
 Open the local address printed by Streamlit. Subsequent sessions can skip installation and training after artifacts exist.
+
+## Measured CPU run
+
+Four epochs on 30,000 training images took 23.84 seconds including validation. Final accuracy on 5,000 held-out validation images was 86.28%.
