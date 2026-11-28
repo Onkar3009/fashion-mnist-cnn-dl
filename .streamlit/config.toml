@@ -1,0 +1,7 @@
+# Keep all dashboard controls readable on the dark theme.
+[theme]
+base="dark"
+primaryColor="#9333EA"
+backgroundColor="#0B0B10"
+secondaryBackgroundColor="#161622"
+textColor="#F3F4F6"
